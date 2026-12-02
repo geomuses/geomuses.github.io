@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a3c24716cd987143",
+        "id": "17cad5ccfd4a4cde",
         "type": "tabs",
         "children": [
           {
-            "id": "6c906c3c96eed1a5",
+            "id": "2f1220741a27fd38",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "python/2026-06-22-py_装饰器.md",
+                "file": "82年生的金智英.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "2026-06-22-py_装饰器"
+              "title": "82年生的金智英"
             }
           }
         ]
@@ -227,9 +227,13 @@
       "decks:Decks": false
     }
   },
-  "active": "6c906c3c96eed1a5",
+  "active": "2f1220741a27fd38",
   "lastOpenFiles": [
     "python/2026-11-04-py_yield.md",
+    "books/2026-11-13-review_为何爱会伤人.md",
+    "books/review_爱的艺术.md",
+    "82年生的金智英.md",
+    "python/2026-06-22-py_装饰器.md",
     "zttachment/hist.png",
     "zttachment/Screenshot 2026-07-05 125704.png",
     "zttachment/qq_plots.png",
@@ -254,10 +258,6 @@
     "database/2026-02-21-mongodb_update.md",
     "database/2026-02-20-mongodb_between_order_by_limit.md",
     "database/2026-02-19-mongodb_select.md",
-    "flask/README1.md",
-    "flask/README.md",
-    "flask/2026-10-25-flask-先背知识.md",
-    "flask/flask_rest/2026-05-14-flask_蓝图.md",
     "language/11",
     "qfin",
     "na",
